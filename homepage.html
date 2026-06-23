@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxuryStay - Premium Hotel Booking</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h2><i class="fas fa-hotel"></i> LuxuryStay</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="file:///C:/Users/admin/Desktop/LuxuryStay/allrooms.html">Rooms</a></li>
+                <li><a href="file:///C:/Users/admin/Desktop/LuxuryStay/about.html">About</a></li>
+                <li><a href="file:///C:/Users/admin/Desktop/LuxuryStay/contact.html">Contact</a></li>
+                <li><a href="file:///C:/Users/admin/Desktop/LuxuryStay/mybookings.html">My Bookings</a></li>
+                <li><a href="file:///C:/Users/admin/Desktop/LuxuryStay/login.html">Logout</a></li>
+            </ul>
+        </div>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+    <div class="hero-content">
+        <h1>Experience Luxury Like Never Before</h1>
+        <p>Book your perfect day with luxury stay - where comfort meets elegance</p>
+    </div>
+</section>
+
+<!-- Modal -->
+<div id="bookingModal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2 id="modalRoomName"></h2>
+        <div class="modal-room-details">
+            <img id="modalRoomImage" src="" alt="">
+            <div class="room-info">
+                <p id="modalRoomDesc"></p>
+                <div class="room-features">
+                    <span id="modalRoomFeatures"></span>
+                </div>
+                <div class="price-section">
+                    <h3 id="modalRoomPrice"></h3>
+                </div>
+                <button id="confirmBooking" class="confirm-btn">Confirm Booking</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>LuxuryStay</h3>
+                <p>Your home away from home. Experience luxury and comfort at its finest.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                <p><i class="fas fa-envelope"></i> info@luxurystay.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Luxury Caloocan, City</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 LuxuryStay. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

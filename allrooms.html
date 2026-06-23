@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>LuxuryStay - All Rooms</title>
+    <link rel="stylesheet" href="allrooms.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="header">
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h2><i class="fas fa-hotel"></i> LuxuryStay</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="homepage.html">Home</a></li>
+                <li><a href="#rooms">Rooms</a></li>
+                <li><a href="file:///C:/Users/admin/Desktop/LuxuryStay/about.html">About</a></li>
+                <li><a href="file:///C:/Users/admin/Desktop/LuxuryStay/contact.html">Contact</a></li>
+                <li><a href="file:///C:/Users/admin/Desktop/LuxuryStay/mybookings.html">My Bookings</a></li>
+                 <li><a href="file:///C:/Users/admin/Desktop/LuxuryStay/login.html">Logout</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <br>
+    <h1>Available Rooms</h1>
+    <p>Select your perfect stay</p>
+</section>
+
+<!-- ROOMS -->
+<section class="rooms-container" id="rooms">
+
+    <!-- ROOM 1 - STANDARD -->
+    <div class="room-card" data-room="standard">
+        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500" alt="Standard Room">
+        <div class="room-info">
+            <h2>Standard Room</h2>
+            <p>1 Bed • Free WiFi • Aircon</p>
+            <div class="price">₱2,500 / night</div>
+            <button onclick="openRoom('standard')">
+                <i class="fas fa-eye"></i> View Details
+            </button>
+        </div>
+    </div>
+
+    <!-- ROOM 2 - DELUXE -->
+    <div class="room-card" data-room="deluxe">
+        <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=500" alt="Deluxe Room">
+        <div class="room-info">
+            <h2>Deluxe Room</h2>
+            <p>King Bed • Smart TV • Mini Bar</p>
+            <div class="price">₱3,800 / night</div>
+            <button onclick="deluxeRoom('deluxe')">
+                <i class="fas fa-eye"></i> View Details
+            </button>
+        </div>
+    </div>
+
+    <!-- ROOM 3 - EXECUTIVE -->
+    <div class="room-card" data-room="executive">
+        <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=500" alt="Executive Room">
+        <div class="room-info">
+            <h2>Executive Room</h2>
+            <p>City View • Balcony • Workspace</p>
+            <div class="price">₱4,500 / night</div>
+            <button onclick="executiveRoom('executive')">
+                <i class="fas fa-eye"></i> View Details
+            </button>
+        </div>
+    </div>
+
+    <!-- ROOM 4 - FAMILY -->
+    <div class="room-card" data-room="family">
+        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500" alt="Family Room">
+        <div class="room-info">
+            <h2>Family Room</h2>
+            <p>3 Beds • Kitchen • Living Area</p>
+            <div class="price">₱6,500 / night</div>
+            <button onclick="familyRoom('family')">
+                <i class="fas fa-eye"></i> View Details
+            </button>
+        </div>
+    </div>
+
+    <!-- ROOM 5 - LUXURY SUITE -->
+    <div class="room-card" data-room="luxury">
+        <img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=500" alt="Luxury Suite">
+        <div class="room-info">
+            <h2>Luxury Suite</h2>
+            <p>King Bed • Jacuzzi • Premium View</p>
+            <div class="price">₱8,000 / night</div>
+            <button onclick="suiteRoom('luxury')">
+                <i class="fas fa-eye"></i> View Details
+            </button>
+        </div>
+    </div>
+
+    <!-- ROOM 6 - PRESIDENTIAL -->
+    <div class="room-card" data-room="presidential">
+        <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=500" alt="Presidential Suite">
+        <div class="room-info">
+            <h2>Presidential Suite</h2>
+            <p>Private Pool • VIP Service</p>
+            <div class="price">₱12,000 / night</div>
+            <button onclick="presidentialRoom('presidential')">
+                <i class="fas fa-eye"></i> View Details
+            </button>
+        </div>
+    </div>
+
+    <!-- ROOM 7 - SINGLE -->
+    <div class="room-card" data-room="single">
+        <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=500" alt="Single Room">
+        <div class="room-info">
+            <h2>Single Room</h2>
+            <p>1 Bed • Budget Friendly</p>
+            <div class="price">₱1,800 / night</div>
+            <button onclick="singleRoom('single')">
+                <i class="fas fa-eye"></i> View Details
+            </button>
+        </div>
+    </div>
+
+    <!-- ROOM 8 - DOUBLE -->
+    <div class="room-card" data-room="double">
+        <img src="https://img.magnific.com/free-photo/3d-rendering-luxury-bedroom-suite-resort-hotel-with-twin-bed-living_105762-2018.jpg?semt=ais_hybrid&w=740&q=80" alt="Double Room">
+        <div class="room-info">
+            <h2>Double Room</h2>
+            <p>2 Beds • Free Breakfast</p>
+            <div class="price">₱3,200 / night</div>
+            <button onclick="doubleRoom('double')">
+                <i class="fas fa-eye"></i> View Details
+            </button>
+        </div>
+    </div>
+
+    <!-- ROOM 9 - OCEAN VIEW -->
+    <div class="room-card" data-room="ocean">
+        <img src="https://www.sripanwa.com/images/villas/two-bedroom-pool-villa-ocean-sunset-view-phuket-sri-panwa-luxury-resort.jpg" alt="Ocean View Room">
+        <div class="room-info">
+            <h2>Ocean View Room</h2>
+            <p>Sea View • Balcony</p>
+            <div class="price">₱5,200 / night</div>
+            <button onclick="oceanRoom('ocean')">
+                <i class="fas fa-eye"></i> View Details
+            </button>
+        </div>
+    </div>
+
+</section>
+
+<!-- JAVASCRIPT FUNCTION -->
+<script>
+function openRoom(roomType) {
+    // Store room selection and redirect to details page
+    sessionStorage.setItem('selectedRoom', roomType);
+    window.location.href = 'roomd.html';
+}
+
+function deluxeRoom(roomType) {
+    // Store room selection and redirect to details page
+    sessionStorage.setItem('selectedRoom', roomType);
+    window.location.href = 'deluxe.html';
+}
+
+function executiveRoom(roomType) {
+    // Store room selection and redirect to details page
+    sessionStorage.setItem('selectedRoom', roomType);
+    window.location.href = 'executive.html';
+}
+
+function familyRoom(roomType) {
+    // Store room selection and redirect to details page
+    sessionStorage.setItem('selectedRoom', roomType);
+    window.location.href = 'family.html';
+}
+
+function suiteRoom(roomType) {
+    // Store room selection and redirect to details page
+    sessionStorage.setItem('selectedRoom', roomType);
+    window.location.href = 'suite.html';
+}
+
+function presidentialRoom(roomType) {
+    // Store room selection and redirect to details page
+    sessionStorage.setItem('selectedRoom', roomType);
+    window.location.href = 'presidential.html';
+}
+
+function singleRoom(roomType) {
+    // Store room selection and redirect to details page
+    sessionStorage.setItem('selectedRoom', roomType);
+    window.location.href = 'single.html';
+}
+
+
+
+function doubleRoom(roomType) {
+    // Store room selection and redirect to details page
+    sessionStorage.setItem('selectedRoom', roomType);
+    window.location.href = 'double.html';
+}
+
+
+
+function oceanRoom(roomType) {
+    // Store room selection and redirect to details page
+    sessionStorage.setItem('selectedRoom', roomType);
+    window.location.href = 'ocean.html';
+}
+
+
+
+// Smooth scroll for anchor links
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+
+</body>
+</html>

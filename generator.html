@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Code Generator - LuxuryStay</title>
+    <link rel="stylesheet" href="generator.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+    <div class="qr-container">
+        <div class="logo">
+            <i class="fas fa-hotel"></i> LuxuryStay
+        </div>
+        
+        <h2>📱 QR Code Generator</h2>
+        <p>Enter your booking system URL below</p>
+        
+        <input type="text" id="urlInput" class="url-input" 
+               placeholder="https://yourhotel.com/signup.html"
+               value="https://yourhotel.com/signup.html">
+        
+        <div id="qrcode"></div>
+        
+        <button class="btn" onclick="generateQR()">
+            <i class="fas fa-qrcode"></i> Generate QR Code
+        </button>
+        
+        <button class="btn download-btn" onclick="downloadQR()">
+            <i class="fas fa-download"></i> Download QR Code
+        </button>
+    </div>
+
+    <script>
+        let qrcode = new QRCode(document.getElementById("qrcode"), {
+            width: 200,
+            height: 200,
+            colorDark : "#000000",
+            colorLight : "#ffffff",
+            correctLevel : QRCode.CorrectLevel.H
+        });
+
+        function generateQR() {
+            const url = document.getElementById('urlInput').value;
+            qrcode.clear();
+            qrcode.makeCode(url);
+        }
+
+        function downloadQR() {
+            const qrImage = document.querySelector('#qrcode img');
+            if (qrImage) {
+                const link = document.createElement('a');
+                link.download = 'luxurystay-signup-qr.png';
+                link.href = qrImage.src;
+                link.click();
+            }
+        }
+
+        // Generate initial QR
+        generateQR();
+    </script>
+</body>
+</html>

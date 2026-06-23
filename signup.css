@@ -1,0 +1,388 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    overflow-x: hidden;
+}
+
+.signup-container {
+    min-height: 100vh;
+    position: relative;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><rect fill="%2300111a" width="1200" height="800"/><path fill="%231a1f2e" d="M0 400Q300 200 600 400T1200 400V800H0z"/><circle fill="%23262332" cx="200" cy="300" r="80"/><circle fill="%23333" cx="800" cy="250" r="60"/><circle fill="%23444" cx="1000" cy="500" r="40"/></svg>');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+/* Header - IDENTICAL to login */
+.header {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    z-index: 100;
+    padding: 1rem 0;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h2 {
+    color: #d4af37;
+    font-size: 1.8rem;
+}
+
+.back-home {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    padding: 0.5rem 1.5rem;
+    border-radius: 25px;
+    background: rgba(212, 175, 55, 0.1);
+    transition: all 0.3s;
+    border: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.back-home:hover {
+    background: #d4af37;
+    color: white;
+}
+
+/* Main Content */
+.main-content {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1rem;
+    position: relative;
+    z-index: 10;
+}
+
+.signup-box {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(20px);
+    border-radius: 30px;
+    padding: 3rem;
+    width: 100%;
+    max-width: 480px; /* Slightly wider for 2-column layout */
+    box-shadow: 0 30px 80px rgba(0,0,0,0.3);
+    border: 1px solid rgba(255,255,255,0.2);
+    animation: slideInUp 0.8s ease;
+}
+
+.welcome-section {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.welcome-section h1 {
+    color: #333;
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+.welcome-section p {
+    color: #666;
+    font-size: 1.1rem;
+}
+
+/* NEW: Form Row for 2-column layout */
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+/* Form Styles - IDENTICAL to login */
+.form-container {
+    position: relative;
+}
+
+.signup-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.form-group {
+    position: relative;
+}
+
+.form-group label {
+    display: block;
+    color: #d4af37;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 1rem 1rem 1rem 3rem;
+    border: 2px solid rgba(212, 175, 55, 0.2);
+    border-radius: 15px;
+    font-size: 1rem;
+    background: rgba(255,255,255,0.8);
+    transition: all 0.3s;
+    backdrop-filter: blur(10px);
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #d4af37;
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.1);
+    background: white;
+}
+
+.input-icon {
+    position: absolute;
+    left: 1rem;
+    top: 2.8rem;
+    color: #d4af37;
+    font-size: 1.1rem;
+    transition: color 0.3s;
+}
+
+.form-group:focus-within .input-icon {
+    color: #d4af37;
+}
+
+/* Terms Checkbox */
+.form-options {
+    margin-bottom: 1rem;
+}
+
+.terms-checkbox {
+    display: flex;
+    align-items: flex-start;
+    cursor: pointer;
+    font-size: 0.9rem;
+    color: #666;
+    line-height: 1.4;
+    position: relative;
+}
+
+.terms-checkbox input {
+    display: none;
+    margin-top: 2px;
+}
+
+.checkmark {
+    width: 20px;
+    height: 20px;
+    border: 2px solid #d4af37;
+    border-radius: 4px;
+    margin-right: 0.75rem;
+    position: relative;
+    flex-shrink: 0;
+    margin-top: 2px;
+    transition: all 0.3s;
+}
+
+.terms-checkbox input:checked + .checkmark {
+    background: #d4af37;
+}
+
+.terms-checkbox input:checked + .checkmark::after {
+    content: '✓';
+    position: absolute;
+    color: white;
+    font-size: 12px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.terms-link {
+    color: #d4af37;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.terms-link:hover {
+    text-decoration: underline;
+}
+
+/* Sign Up Button */
+.signup-btn {
+    background: linear-gradient(45deg, #d4af37, #f1c40f);
+    color: #333;
+    border: none;
+    padding: 1.2rem;
+    border-radius: 15px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    transition: all 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+.signup-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 15px 35px rgba(212, 175, 55, 0.4);
+}
+
+.signup-btn:active {
+    transform: translateY(0);
+}
+
+.divider {
+    position: relative;
+    text-align: center;
+    margin: 2rem 0;
+    color: #999;
+}
+
+.divider::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #ddd, transparent);
+}
+
+.divider span {
+    background: rgba(255,255,255,0.95);
+    padding: 0 1rem;
+    font-size: 0.9rem;
+}
+
+.google-signup-btn {
+    width: 100%;
+    background: white;
+    color: #333;
+    border: 2px solid #ddd;
+    padding: 1rem;
+    border-radius: 15px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.8rem;
+    transition: all 0.3s;
+    margin-bottom: 1.5rem;
+}
+
+.google-signup-btn:hover {
+    border-color: #d4af37;
+    box-shadow: 0 10px 25px rgba(212, 175, 55, 0.2);
+    transform: translateY(-1px);
+}
+
+.google-signup-btn i {
+    color: #db4437;
+    font-size: 1.2rem;
+}
+
+.login-link {
+    text-align: center;
+}
+
+.login-link p {
+    color: #666;
+    font-size: 0.95rem;
+}
+
+.login-link a {
+    color: #d4af37;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.login-link a:hover {
+    color: #f1c40f;
+}
+
+/* Footer - IDENTICAL */
+.footer {
+    position: absolute;
+    bottom: 1rem;
+    left: 0;
+    right: 0;
+    text-align: center;
+    color: rgba(255,255,255,0.8);
+    z-index: 10;
+}
+
+.footer a {
+    color: rgba(255,255,255,0.9);
+    text-decoration: none;
+}
+
+.footer a:hover {
+    color: #d4af37;
+}
+
+/* Animations */
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-10px); }
+    75% { transform: translateX(10px); }
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+    .signup-box {
+        padding: 2rem 1.5rem;
+        margin: 1rem;
+        border-radius: 20px;
+        max-width: 100%;
+    }
+    
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .welcome-section h1 {
+        font-size: 2rem;
+    }
+    
+    .header {
+        padding: 0.8rem 0;
+    }
+    
+    .logo h2 {
+        font-size: 1.5rem;
+    }
+}
+
+

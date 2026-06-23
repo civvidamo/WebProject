@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - LuxuryStay</title>
+    <link rel="stylesheet" href="signup.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="signup-container">
+        <!-- Background Pattern -->
+        <div class="background-pattern"></div>
+        
+        <!-- Header -->
+        <header class="header">
+            <div class="nav-container">
+                <div class="logo">
+                    <h2><i class="fas fa-hotel"></i> LuxuryStay</h2>
+                </div>
+                <a href="homepage.html" class="back-home">← Back to Home</a>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="signup-box">
+                <!-- Welcome Section -->
+                <div class="welcome-section">
+                    <h1>Create Account</h1>
+                    <p>Join LuxuryStay and unlock exclusive hotel deals</p>
+                </div>
+
+                <!-- Sign Up Form -->
+                <div class="form-container">
+                    <form id="signupForm" class="signup-form">
+                        <!-- Personal Info -->
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName"><i class="fas fa-user"></i> First Name</label>
+                                <input type="text" id="firstName" required>
+                                <span class="input-icon"><i class="fas fa-user"></i></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName"><i class="fas fa-user"></i> Last Name</label>
+                                <input type="text" id="lastName" required>
+                                <span class="input-icon"><i class="fas fa-user"></i></span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email"><i class="fas fa-envelope"></i> Email Address</label>
+                            <input type="email" id="email" required>
+                            <span class="input-icon"><i class="fas fa-envelope"></i></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone"><i class="fas fa-phone"></i> Phone Number</label>
+                            <input type="tel" id="phone" required>
+                            <span class="input-icon"><i class="fas fa-phone"></i></span>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="password"><i class="fas fa-lock"></i> Password</label>
+                                <input type="password" id="password" required minlength="6">
+                                <span class="input-icon"><i class="fas fa-lock"></i></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="confirmPassword"><i class="fas fa-lock"></i> Confirm Password</label>
+                                <input type="password" id="confirmPassword" required>
+                                <span class="input-icon"><i class="fas fa-lock"></i></span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="birthDate"><i class="fas fa-calendar"></i> Date of Birth</label>
+                            <input type="date" id="birthDate" required>
+                            <span class="input-icon"><i class="fas fa-calendar"></i></span>
+                        </div>
+
+                        <!-- Terms Checkbox -->
+                        <div class="form-options">
+                            <label class="terms-checkbox">
+                                <input type="checkbox" id="terms" required>
+                                <span class="checkmark"></span>
+                                I agree to <a href="#" class="terms-link">Terms & Conditions</a> and <a href="#" class="terms-link">Privacy Policy</a>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="signup-btn">
+                            <span>Create Account</span>
+                            <i class="fas fa-user-plus"></i>
+                        </button>
+                    </form>
+
+                    <!-- Divider -->
+                    <div class="divider">
+                        <span>or sign up with</span>
+                    </div>
+
+                    <!-- Google Sign Up -->
+                    <button class="google-signup-btn" id="googleSignup">
+                        <i class="fab fa-google"></i>
+                        Continue with Google
+                    </button>
+
+                    <!-- Login Link -->
+                    <div class="login-link">
+                        <p>Already have an account? <a href="login.html" id="showLogin">Sign in here</a></p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <p>&copy; 2026 LuxuryStay. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="signup.js"></script>
+</body>
+</html>

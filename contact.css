@@ -1,0 +1,57 @@
+/* contact.css - Custom styles for Contact page, matching homepage style */
+
+.contact-section {
+    padding: 80px 20px;
+    max-width: 1200px;
+    margin: auto;
+    text-align: center;
+}
+
+.contact-title {
+    font-size: 3rem;
+    color: #d4af37;
+    margin-bottom: 40px;
+}
+
+.contact-info {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.contact-card {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    width: 250px;
+    transition: transform 0.3s;
+    text-align: center;
+}
+
+.contact-card:hover {
+    transform: translateY(-10px);
+}
+
+.contact-card h3 {
+    color: #d4af37;
+    margin-bottom: 15px;
+}
+
+.contact-card p {
+    margin: 10px 0;
+    font-size: 1.1rem;
+    color: #555;
+}
+
+@media(max-width: 768px) {
+    .contact-info {
+        flex-direction: column;
+        align-items: center;
+    }
+    .contact-card {
+        width: 100%;
+        max-width: 300px;
+    }
+}
